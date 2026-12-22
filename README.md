@@ -26,13 +26,3 @@ This repository provides the MATLAB source code of the Imaginary Quadratic Field
 | Maximum number of function evaluations (maxFE) | 100,000 |
 | Number of independent runs | 30 |
 
-**Note:** The actual population size of IDTEA is twice the population size specified in MToP, i.e., `NP = 2 × Prob.N = 100`.
-
-## Benchmark Suites
-
-IDTEA is evaluated on 19 dual-task benchmark instances from two evolutionary multitasking benchmark suites:
-
-- **CEC2017:** 9 benchmark instances.
-- **WCCI2020:** 10 benchmark instances.
-
-All benchmark problems are available in MToP.
