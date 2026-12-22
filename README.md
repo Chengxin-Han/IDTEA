@@ -18,22 +18,6 @@ This repository provides the MATLAB source code of the Imaginary Quadratic Field
 4. Select IDTEA and a dual-task single-objective optimization problem.
 5. Configure the experimental parameters and run the algorithm.
 
-## Parameter Settings
-
-The default parameter settings of IDTEA are listed below.
-
-| Parameter | Description | Default Value |
-|-----------|-------------|---------------|
-| pm | Evolution control parameter | 0.5 |
-| pn | Local search control parameter | 0.005 |
-
-The acceptance probability `pc` follows a fixed two-stage strategy:
-
-- `pc = 0.2` when `FE < maxFE / 2`.
-- `pc = 0.01` when `FE >= maxFE / 2`.
-
-These values are fixed in the source code and require no additional configuration.
-
 ## Experimental Settings
 
 | Setting | Value |
