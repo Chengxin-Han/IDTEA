@@ -2,7 +2,7 @@
 
 This repository provides the MATLAB source code of the Imaginary Quadratic Field-Based Dual-Task Evolutionary Algorithm (IDTEA) proposed in the paper:
 
-**A Dual-Task Evolutionary Optimization Algorithm With a Symbiotic Evolution Mechanism Based on Imaginary Quadratic Fields**
+**A Dual-Task Evolutionary Optimization Algorithm With Symbiotic Evolution Mechanism Based on Imaginary Quadratic Fields**
 
 ## Introduction
 
