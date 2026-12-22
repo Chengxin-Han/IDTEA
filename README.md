@@ -4,15 +4,6 @@ This repository provides the MATLAB source code of the Imaginary Quadratic Field
 
 **A Dual-Task Evolutionary Optimization Algorithm With Symbiotic Evolution Mechanism Based on Imaginary Quadratic Fields**
 
-## Introduction
-
-IDTEA is a dual-task evolutionary optimization algorithm based on the direct product of rings constructed over an imaginary quadratic field. It represents the solutions of two optimization tasks as a symbiotic entity and utilizes algebraic operations to enable information sharing and knowledge transfer between tasks.
-
-IDTEA consists of three main operators:
-
-- **CR-GSO:** Commutative Ring-based Global Search Operator.
-- **OBL-GLS:** Opposition-Based Learning and Gaussian Local Search Operator.
-- **DTSO:** Dual-Task Selection Operator.
 
 ## Requirements
 
